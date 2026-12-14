@@ -8,7 +8,7 @@ The system is powered by an Arduino Nano, using an MPR121 capacitive touch contr
 
 ---
 
-## ⚠️ Revision 2.1 Notice & Status
+## Revision 2.1 Notice & Status
 
 **Current Status:** Untested (Revision 2.1)
 
@@ -23,7 +23,7 @@ The repository has been updated with **Revision 2.1 (Rev 2.1)** files. This vers
 
 ---
 
-## 🔄 Future Updates
+## Future Updates
 
 As soon as I manufacture, assemble, and verify the physical Rev 2 boards in my setup, I will test all functions and update this README with a confirmed status.
 
